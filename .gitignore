@@ -1,0 +1,6 @@
+.aris/
+.agents/skills/aris/
+
+__pycache__/
+*.pyc
+Thumbs.db
