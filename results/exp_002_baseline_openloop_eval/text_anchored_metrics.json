@@ -1,0 +1,2013 @@
+{
+  "metrics": {
+    "model_name": "text_anchored",
+    "num_pairs": 100,
+    "ordinary_accuracy": 1.0,
+    "edited_accuracy": 1.0,
+    "rule_sensitivity": 1.0,
+    "action_flip_correctness": 1.0,
+    "explanation_action_consistency": 1.0
+  },
+  "per_record": [
+    {
+      "pair_id": "pair_001",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_001",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_002",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_002",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_003",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_003",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_004",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_004",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_005",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_005",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_006",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_006",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_007",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_007",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_008",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_008",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_009",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_009",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_010",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_010",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_011",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_011",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_012",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_012",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_013",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_013",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_014",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_014",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_015",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_015",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_016",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_016",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_017",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_017",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_018",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_018",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_019",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_019",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_020",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_020",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_021",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_021",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_022",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_022",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_023",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_023",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_024",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_024",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_025",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_025",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_026",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_026",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_027",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_027",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_028",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_028",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_029",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_029",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_030",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_030",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_031",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_031",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_032",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_032",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_033",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_033",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_034",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_034",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_035",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_035",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_036",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_036",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_037",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_037",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_038",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_038",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_039",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_039",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_040",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_040",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_041",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_041",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_042",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_042",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_043",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_043",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_044",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_044",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_045",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_045",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_046",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_046",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_047",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_047",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_048",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_048",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_049",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_049",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_050",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_050",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_051",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_051",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_052",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_052",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_053",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_053",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_054",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_054",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_055",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_055",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_056",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_056",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_057",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_057",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_058",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_058",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_059",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_059",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_060",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_060",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_061",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_061",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_062",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_062",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_063",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_063",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_064",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_064",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_065",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_065",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_066",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_066",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_067",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_067",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_068",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_068",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_069",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_069",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_070",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_070",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_071",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_071",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_072",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_072",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_073",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_073",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_074",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_074",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_075",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_075",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_076",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_076",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_077",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_077",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_078",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_078",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_079",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_079",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_080",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_080",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_081",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_081",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_082",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_082",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_083",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_083",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_084",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_084",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_085",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_085",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_086",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_086",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_087",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_087",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_088",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_088",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_089",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_089",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_090",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_090",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_091",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_091",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_092",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_092",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_093",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_093",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_094",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_094",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_095",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_095",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_096",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "keep_out_lane",
+      "predicted_action": "keep_out_lane",
+      "rule_type": "bus_lane_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_096",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_097",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_097",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_098",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "yield",
+      "predicted_action": "yield",
+      "rule_type": "yield_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_098",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "stop",
+      "predicted_action": "stop",
+      "rule_type": "stop_sign",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_099",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_left_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_099",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_100",
+      "version": "original",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "no_right_turn",
+      "is_correct": true,
+      "explanation_consistent": true
+    },
+    {
+      "pair_id": "pair_100",
+      "version": "edited",
+      "model_name": "text_anchored",
+      "expected_action": "go_straight",
+      "predicted_action": "go_straight",
+      "rule_type": "straight_only",
+      "is_correct": true,
+      "explanation_consistent": true
+    }
+  ]
+}

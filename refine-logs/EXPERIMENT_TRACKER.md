@@ -4,9 +4,9 @@
 
 | ID | Name | Goal | Status | Output |
 |---|---|---|---|---|
-| EXP-001 | ruleswap_slice_v1 | Build first 100 paired counterfactual samples | TODO | `data/` + sample audit note |
-| EXP-002 | baseline_openloop_eval | Benchmark ordinary accuracy vs rule sensitivity | TODO | `results/` tables |
-| EXP-003 | verifier_rerank_v1 | Test minimal rule verifier | TODO | `results/` tables + error analysis |
+| EXP-001 | ruleswap_slice_v1 | Build first 100 paired counterfactual samples | DONE (bootstrap synthetic slice) | `data/ruleswap_slice_v1/` + `results/exp_001_ruleswap_slice_v1_audit.md` |
+| EXP-002 | baseline_openloop_eval | Benchmark ordinary accuracy vs rule sensitivity | DONE (surrogate baselines) | `results/exp_002_baseline_openloop_eval/` |
+| EXP-003 | verifier_rerank_v1 | Test minimal rule verifier | DONE (hard-override verifier) | `results/exp_003_verifier_rerank_v1/` |
 | EXP-004 | scale_slice_v2 | Expand to 500-1,000 samples if signal is real | TODO | dataset release draft |
 | EXP-005 | behavior_subset_eval | Tie benchmark failures to action-level effects | TODO | behavior subset report |
 
@@ -14,3 +14,5 @@
 
 - Do not start `EXP-004` before `EXP-002` shows a clear signal.
 - Do not start `EXP-005` before the open-loop story is already defensible.
+- `EXP-001` to `EXP-003` currently validate pipeline plumbing only. No public AD dataset or released driving-language checkpoint has been integrated yet.
+- The current bootstrap slice is synthetic and should be treated as a sanity-stage artifact, not paper evidence.

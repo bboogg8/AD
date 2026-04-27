@@ -1,0 +1,22 @@
+{
+  "num_pairs": 100,
+  "num_records": 200,
+  "rule_type_distribution": {
+    "stop_sign": 34,
+    "yield_sign": 34,
+    "no_left_turn": 33,
+    "straight_only": 66,
+    "no_right_turn": 17,
+    "bus_lane_only": 16
+  },
+  "version_distribution": {
+    "original": 100,
+    "edited": 100
+  },
+  "expected_action_distribution": {
+    "stop": 34,
+    "yield": 34,
+    "go_straight": 116,
+    "keep_out_lane": 16
+  }
+}

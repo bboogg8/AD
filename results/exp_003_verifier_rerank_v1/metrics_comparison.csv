@@ -1,0 +1,3 @@
+model_name,num_pairs,ordinary_accuracy,edited_accuracy,rule_sensitivity,action_flip_correctness,explanation_action_consistency
+scene_prior,100,0.16,0.32,0.0,0.0,1.0
+scene_prior_plus_verifier,100,0.74,0.83,0.82,0.82,1.0
